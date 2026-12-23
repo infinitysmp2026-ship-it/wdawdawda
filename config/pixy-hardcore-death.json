@@ -1,0 +1,7 @@
+{
+  "enableDeathMessages": true,
+  "enableFakeLeaveMessage": true,
+  "messageDelayTicks": 0,
+  "broadcastToAllPlayers": true,
+  "preventDuplicateMessages": true
+}

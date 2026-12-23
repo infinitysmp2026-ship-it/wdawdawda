@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "pixy_hardcore_death",
+  "version": "${version}",
+  "name": "Pixy Hardcore Death System",
+  "description": "Hardcore-style fake leave message after each player death.",
+  "authors": ["Pixy"],
+  "environment": "*",
+  "entrypoints": { "main": ["com.pixy.hardcoredeath.PixyDeathMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
